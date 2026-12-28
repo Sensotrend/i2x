@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 620" fill="none">
+  <!-- Four lines in i2X's style: 40 apart, 20 thick -->
+  <g stroke-width="20" stroke-linecap="round">
+    <path stroke="#212b55" d="M160 900V300M120 900V300M80 900V300M40 900V300"/>
+    <path stroke="#4161ad" d="M160 300A130 130 0 0 1 420 300V370A190 190 0 0 0 610 560H1400M120 300A170 170 0 0 1 460 300V370A150 150 0 0 0 610 520H1400M80 300A210 210 0 0 1 500 300V370A110 110 0 0 0 610 480H1400M40 300A250 250 0 0 1 540 300V370A70 70 0 0 0 610 440H1400"/>
+  </g>
+  <!-- Sensotrend's circle: outer radius 55, inner radius 40, scaled -->
+  <circle cx="290" cy="300" r="64.8" stroke="#17458d" stroke-width="20.5"/>
+</svg>

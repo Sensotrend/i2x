@@ -1,0 +1,6 @@
+.DS_Store
+.claude/
+
+# i2X's manual isn't ours to publish, and it rules out redrawn logos
+brand/i2x/i2X_LogoManual.pdf
+brand/i2x/i2x-logo-animated.svg
